@@ -1,0 +1,5 @@
+fastapi
+uvicron
+sqlalchemy
+aioslite
+pydantic
